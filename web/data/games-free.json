@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-19T13:57:00.839640+00:00",
+  "updated": "2026-12-19T18:12:42.175105+00:00",
   "currentFree": [
+    {
+      "id": "72467132b3e742c79481a79eaf6c9acc",
+      "slug": "1000xresist-fd0537",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "1000xRESIST",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "epicUrl": "https://store.epicgames.com/ko/p/1000xresist-fd0537",
+      "freePeriod": {
+        "start": "2026-12-19T16:00:00+00:00",
+        "end": "2026-12-20T16:00:00+00:00"
+      },
+      "genres": [],
+      "rating": {
+        "epic": null,
+        "metacritic": 86,
+        "opencritic": null,
+        "steam": null,
+        "scoreColor": "green"
+      }
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "81a75596086e4f83892d91474be74590",
+      "slug": "holidaysale-mysterygame5-2026",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Mystery Game 5 - Holiday Sale 2026",
+      "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame5-2026",
+      "freePeriod": {
+        "start": "2026-12-20T16:00:00+00:00",
+        "end": "2026-12-21T16:00:00+00:00"
+      },
+      "genres": []
+    }
+  ],
+  "past": [
     {
       "id": "7b086ec5e2da42aa95a0197c4bea79e2",
       "slug": "plateup-a99631",
@@ -13,24 +50,7 @@
         "end": "2026-12-19T16:00:00+00:00"
       },
       "genres": []
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "72467132b3e742c79481a79eaf6c9acc",
-      "slug": "holidaysale-mysterygame4-2026",
-      "namespace": "d5241c76f178492ea1540fce45616757",
-      "title": "Mystery Game 4 - Holiday Sale 2026",
-      "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame4-2026",
-      "freePeriod": {
-        "start": "2026-12-19T16:00:00+00:00",
-        "end": "2026-12-20T16:00:00+00:00"
-      },
-      "genres": []
-    }
-  ],
-  "past": [
+    },
     {
       "id": "b5d4165634b946f2a40e5162a7b6288f",
       "slug": "my-time-at-sandrock",

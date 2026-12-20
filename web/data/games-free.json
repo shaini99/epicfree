@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-20T11:57:24.428796+00:00",
+  "updated": "2026-12-20T17:09:40.075938+00:00",
   "currentFree": [
+    {
+      "id": "81a75596086e4f83892d91474be74590",
+      "slug": "graveyard-keeper-fa5116",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Graveyard Keeper",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+      "epicUrl": "https://store.epicgames.com/ko/p/graveyard-keeper-fa5116",
+      "freePeriod": {
+        "start": "2026-12-20T16:00:00+00:00",
+        "end": "2026-12-21T16:00:00+00:00"
+      },
+      "genres": []
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "74af9838712c44f7a8c3fd70a42b8acb",
+      "slug": "holidaysale-mysterygame6-2026",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Mystery Game 6 - Holiday Sale 2026",
+      "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame6-2026",
+      "freePeriod": {
+        "start": "2026-12-21T16:00:00+00:00",
+        "end": "2026-12-22T16:00:00+00:00"
+      },
+      "genres": []
+    }
+  ],
+  "past": [
     {
       "id": "72467132b3e742c79481a79eaf6c9acc",
       "slug": "1000xresist-fd0537",
@@ -20,24 +50,7 @@
         "steam": null,
         "scoreColor": "green"
       }
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "81a75596086e4f83892d91474be74590",
-      "slug": "holidaysale-mysterygame5-2026",
-      "namespace": "d5241c76f178492ea1540fce45616757",
-      "title": "Mystery Game 5 - Holiday Sale 2026",
-      "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame5-2026",
-      "freePeriod": {
-        "start": "2026-12-20T16:00:00+00:00",
-        "end": "2026-12-21T16:00:00+00:00"
-      },
-      "genres": []
-    }
-  ],
-  "past": [
+    },
     {
       "id": "7b086ec5e2da42aa95a0197c4bea79e2",
       "slug": "plateup-a99631",

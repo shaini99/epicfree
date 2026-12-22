@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:25:24.761389+00:00",
+  "updated": "2026-12-22T15:41:17.322331+00:00",
   "currentFree": [
     {
       "id": "74af9838712c44f7a8c3fd70a42b8acb",
@@ -18,14 +18,27 @@
   "upcoming": [
     {
       "id": "b2472cbf4aba450cb3b11381e23636a8",
-      "slug": "holidaysale-mysterygame7-2026",
+      "slug": "dungeon-clawler-e9f16f",
       "namespace": "d5241c76f178492ea1540fce45616757",
-      "title": "Mystery Game 7 - Holiday Sale 2026",
-      "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame7-2026",
+      "title": "Dungeon Clawler",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+      "epicUrl": "https://store.epicgames.com/ko/p/dungeon-clawler-e9f16f",
       "freePeriod": {
         "start": "2026-12-22T16:00:00+00:00",
         "end": "2026-12-23T16:00:00+00:00"
+      },
+      "genres": []
+    },
+    {
+      "id": "86cc1add6fcb4338a3507126ecb8c12b",
+      "slug": "holidaysale-mysterygame8-2026",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Mystery Game 8 - Holiday Sale 2026",
+      "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame8-2026",
+      "freePeriod": {
+        "start": "2026-12-23T16:00:00+00:00",
+        "end": "2026-12-24T16:00:00+00:00"
       },
       "genres": []
     }

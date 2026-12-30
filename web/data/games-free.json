@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:44:48.283773+00:00",
+  "updated": "2026-12-30T15:54:29.799940+00:00",
   "currentFree": [
     {
       "id": "6530149f2d574e2a923fe059027e1473",
@@ -24,12 +24,25 @@
   ],
   "upcoming": [
     {
-      "id": "59e442a7230d4f5ea04d51c79d4eda1e",
-      "slug": "holidaysale-mysterygame15-2026",
+      "id": "bc46e442de0b4d2aaf317a947e1c0ce1",
+      "slug": "holidaysale-mysterygame16-2026",
       "namespace": "d5241c76f178492ea1540fce45616757",
-      "title": "Mystery Game 15 - Holiday Sale 2026",
+      "title": "Mystery Game 16 - Holiday Sale 2026",
       "thumbnail": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
-      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame15-2026",
+      "epicUrl": "https://store.epicgames.com/ko/p/holidaysale-mysterygame16-2026",
+      "freePeriod": {
+        "start": "2026-12-31T16:00:00+00:00",
+        "end": "2027-01-07T16:00:00+00:00"
+      },
+      "genres": []
+    },
+    {
+      "id": "59e442a7230d4f5ea04d51c79d4eda1e",
+      "slug": "another-crabs-treasure-643c46",
+      "namespace": "d5241c76f178492ea1540fce45616757",
+      "title": "Another Crab's Treasure",
+      "thumbnail": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "epicUrl": "https://store.epicgames.com/ko/p/another-crabs-treasure-643c46",
       "freePeriod": {
         "start": "2026-12-30T16:00:00+00:00",
         "end": "2026-12-31T16:00:00+00:00"
